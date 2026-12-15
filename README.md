@@ -4,7 +4,7 @@
 
 I'm a Master's student in Data Science at TU Dortmund. I build AI agents and RAG systems, deploy them on AWS, and test them with real measurements. I'm also a co-author of an ICPR 2024 paper on text generation.
 
-📍 Dortmund, Germany. **Looking for a working student role in AI and LLM engineering.**
+📍 Dortmund, Germany. **Open to internships and working student roles in AI and LLM engineering.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paritosh-sharma-ai) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:paritoshsharma025@gmail.com)
 
@@ -30,7 +30,7 @@ Gives employees cited answers from company documents while keeping restricted fi
 
 `AWS Bedrock` `LangGraph` `Pinecone` `Guardrails` `Docker` `GitHub Actions`
 
-### 🌱 [Plant Species Classification](https://github.com/Paritosh025/plant-species-classifier): deep learning model comparison
+### 🌱 [Plant Species Classifier](https://github.com/Paritosh025/plant-species-classifier): deep learning model comparison
 
 Compares five image models on 12 plant seedling species.
 
