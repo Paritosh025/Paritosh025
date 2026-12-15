@@ -34,8 +34,9 @@ Gives employees cited answers from company documents while keeping restricted fi
 
 Compares five image models on 12 plant seedling species.
 
-- Validation accuracy: **79.44% → 96.25%** (custom CNN to ViT-B/16)
-- EfficientNet-B0 reaches 96.11% with over **20 times fewer parameters** than ViT-B/16
+- Fine-tuned models reach **96.6% to 97.9% accuracy** on 713 unseen test images, against 87.4% for a custom CNN
+- EfficientNet-B0 nearly matches ViT-B/16 with over **20 times fewer parameters** and runs about **6 times faster** on a CPU
+- Grad-CAM heatmaps show that the model focuses on the leaves, not the background
 
 `PyTorch Lightning` `Vision Transformer` `EfficientNet` `Transfer Learning`
 
