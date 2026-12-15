@@ -1,35 +1,59 @@
-# 💫 About Me:
-👨‍💻 About Me<br>🎓 M.Sc. Data Science student at TU Dortmund<br>🎓 B.Tech in Computer Science & Engineering (IIIT Una)<br>🔬 Research Intern at IIT Patna (Medical Imaging & NLP)<br>📄 Co-author of ICPR 2024 paper (AI-based Story Generation)
+# Hi, I'm Paritosh 👋
 
+**AI Engineer | Agentic AI & LLM Systems | RAG & NLP**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paritosh-sharma-ai) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:paritoshsharma025@gmail.com) 
+I'm a Master's student in Data Science at TU Dortmund. I build AI agents and RAG systems, deploy them on AWS, and test them with real measurements. I'm also a co-author of an ICPR 2024 paper on text generation.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-<!-- # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Paritosh025&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Paritosh025&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Paritosh025&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+📍 Dortmund, Germany. **Looking for a working student role in AI and LLM engineering.**
 
----
-[![](https://visitcount.itsvg.in/api?id=Paritosh025&icon=0&color=0)](https://visitcount.itsvg.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paritosh-sharma-ai) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:paritoshsharma025@gmail.com)
 
--->
+## Featured projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### ✈️ [TripPolicy Copilot](https://github.com/Paritosh025/trippolicy-copilot): multi-agent travel policy assistant
 
-<!--
-**Paritosh025/Paritosh025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI agents that plan business trips and catch policy violations before booking, not after the money is spent.
 
-Here are some ideas to get you started:
+- Flight, hotel, weather and policy agents run in parallel, and a manager approves every trip
+- Detected policy violations: **29% → 100%** on a live 10-trip benchmark
+- Planning time **52% lower**, cost per trip **33% lower**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`LangGraph` `MCP` `Corrective RAG` `FastAPI` `PostgreSQL` `ONNX Runtime` `AWS`
+
+### 🔐 [NeedToKnow](https://github.com/Paritosh025/needtoknow-ai): secure enterprise RAG assistant
+
+Gives employees cited answers from company documents while keeping restricted files out of reach.
+
+- Permissions are checked inside every search: **0 leaks in 660** retrieved passages
+- **29 of 29** test questions answered correctly, typically in **2.4 seconds**
+- Guardrails against prompt injection, masking of personal data, and 136 automated tests
+
+`AWS Bedrock` `LangGraph` `Pinecone` `Guardrails` `Docker` `GitHub Actions`
+
+### 🌱 [Plant Species Classification](https://github.com/Paritosh025/Plant-Speicies-Classification): deep learning model comparison
+
+Compares five image models on 12 plant seedling species.
+
+- Validation accuracy: **79.44% → 96.25%** (custom CNN to ViT-B/16)
+- EfficientNet-B0 reaches 96.11% with over **20 times fewer parameters** than ViT-B/16
+
+`PyTorch Lightning` `Vision Transformer` `EfficientNet` `Transfer Learning`
+
+## Research
+
+- 📄 **[AI Based Story Generation](https://doi.org/10.1007/978-3-031-78128-5_3)**, ICPR 2024, Springer LNCS. We fine-tuned GPT-2 on 12 novels and compared it with an LSTM, using a human survey and GPT-4o as a judge.
+- 🩻 **Research Intern, IIT Patna.** Worked on models that draft written reports from chest X-rays.
+
+## Skills
+
+| Area | Tools |
+|---|---|
+| **Agentic AI & LLMs** | LangGraph, LangChain, Multi-Agent Systems, RAG, MCP, OpenAI API, AWS Bedrock, Guardrails, LLM Evaluation |
+| **Machine Learning & NLP** | PyTorch, TensorFlow, Hugging Face Transformers, Computer Vision, scikit-learn, ONNX Runtime |
+| **Backend & Cloud** | FastAPI, PostgreSQL, Pinecone, Docker, Linux, GitHub Actions, AWS (S3, ECR, EC2) |
+| **Programming** | Python, SQL, C/C++, JavaScript |
+
+## Education
+
+- **M.Sc. Data Science**, TU Dortmund University (2024 to present)
+- **B.Tech Computer Science and Engineering**, IIIT Una (2020 to 2024)
