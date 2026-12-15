@@ -1,3 +1,5 @@
+<a href="https://paritosh025.github.io/portfolio/"><img src="assets/paritosh.png" alt="Paritosh Sharma" width="170" align="right"></a>
+
 # Hi, I'm Paritosh 👋
 
 **AI Engineer | Agentic AI & LLM Systems | RAG & NLP**
@@ -6,7 +8,7 @@ I'm a Master's student in Data Science at TU Dortmund. I build AI agents and RAG
 
 📍 Dortmund, Germany. **Open to internships and working student roles in AI and LLM engineering.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paritosh-sharma-ai) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:paritoshsharma025@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?logo=githubpages&logoColor=white)](https://paritosh025.github.io/portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paritosh-sharma-ai) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:paritoshsharma025@gmail.com)
 
 ## Featured projects
 
