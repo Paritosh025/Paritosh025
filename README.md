@@ -1,5 +1,3 @@
-<a href="https://paritosh025.github.io/portfolio/"><img src="assets/paritosh.png" alt="Paritosh Sharma" width="170" align="right"></a>
-
 # Hi, I'm Paritosh 👋
 
 **AI Engineer | Agentic AI & LLM Systems | RAG & NLP**
