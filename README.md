@@ -30,7 +30,7 @@ Gives employees cited answers from company documents while keeping restricted fi
 
 `AWS Bedrock` `LangGraph` `Pinecone` `Guardrails` `Docker` `GitHub Actions`
 
-### 🌱 [Plant Species Classification](https://github.com/Paritosh025/Plant-Speicies-Classification): deep learning model comparison
+### 🌱 [Plant Species Classification](https://github.com/Paritosh025/plant-species-classifier): deep learning model comparison
 
 Compares five image models on 12 plant seedling species.
 
