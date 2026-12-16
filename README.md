@@ -10,7 +10,7 @@ I'm a Master's student in Data Science at TU Dortmund. I build AI agents and RAG
 
 ## Featured projects
 
-### ✈️ [TripPolicy Copilot](https://github.com/Paritosh025/trippolicy-copilot): multi-agent travel policy assistant
+### ✈️ [TripPolicy Copilot](https://github.com/Paritosh025/trippolicy-copilot): multi-agent travel policy assistant (2026)
 
 AI agents that plan business trips and catch policy violations before booking, not after the money is spent.
 
@@ -20,7 +20,7 @@ AI agents that plan business trips and catch policy violations before booking, n
 
 `LangGraph` `MCP` `Corrective RAG` `FastAPI` `PostgreSQL` `ONNX Runtime` `AWS`
 
-### 🔐 [NeedToKnow](https://github.com/Paritosh025/needtoknow-ai): secure enterprise RAG assistant
+### 🔐 [NeedToKnow](https://github.com/Paritosh025/needtoknow-ai): secure enterprise RAG assistant (2026)
 
 Gives employees cited answers from company documents while keeping restricted files out of reach.
 
@@ -30,7 +30,7 @@ Gives employees cited answers from company documents while keeping restricted fi
 
 `AWS Bedrock` `LangGraph` `Pinecone` `Guardrails` `Docker` `GitHub Actions`
 
-### 🌱 [Plant Species Classifier](https://github.com/Paritosh025/plant-species-classifier): deep learning model comparison
+### 🌱 [Plant Species Classifier](https://github.com/Paritosh025/plant-species-classifier): deep learning model comparison (2025)
 
 Compares five image models on 12 plant seedling species.
 
@@ -43,15 +43,16 @@ Compares five image models on 12 plant seedling species.
 ## Research
 
 - 📄 **[AI Based Story Generation](https://doi.org/10.1007/978-3-031-78128-5_3)**, ICPR 2024, Springer LNCS. We fine-tuned GPT-2 on 12 novels and compared it with an LSTM, using a human survey and GPT-4o as a judge.
-- 🩻 **Research Intern, IIT Patna.** Worked on models that draft written reports from chest X-rays.
+- 🩻 **Research Intern, IIT Patna (2023).** Worked on radiology report generation: prepared 7,470 chest X-rays and 3,955 reports, and trained a CNN-LSTM image captioning model in TensorFlow/Keras.
 
 ## Skills
 
 | Area | Tools |
 |---|---|
-| **Agentic AI & LLMs** | LangGraph, LangChain, Multi-Agent Systems, RAG, MCP, OpenAI API, AWS Bedrock, Guardrails, LLM Evaluation |
+| **Agentic AI & LLMs** | LangGraph, LangChain, Multi-Agent Systems, RAG, MCP, OpenAI API, AWS Bedrock, Guardrails, LLM Evaluation, LangSmith, Prompt Engineering |
 | **Machine Learning & NLP** | PyTorch, TensorFlow, Hugging Face Transformers, Computer Vision, scikit-learn, ONNX Runtime |
-| **Backend & Cloud** | FastAPI, PostgreSQL, Pinecone, Docker, Linux, GitHub Actions, AWS (S3, ECR, EC2) |
+| **Backend & Cloud** | FastAPI, PostgreSQL, Pinecone, Docker, Linux, GitHub Actions, pytest, AWS (S3, ECR, EC2) |
+| **Data Science** | Pandas, NumPy, Statistical Modeling, Simulation-Based Inference, Model Evaluation |
 | **Programming** | Python, SQL, C/C++, JavaScript |
 
 ## Education
