@@ -43,7 +43,7 @@ Compares five image models on 12 plant seedling species.
 ## Research
 
 - 📄 **[AI Based Story Generation](https://doi.org/10.1007/978-3-031-78128-5_3)**, ICPR 2024, Springer LNCS. We fine-tuned GPT-2 on 12 novels and compared it with an LSTM, using a human survey and GPT-4o as a judge.
-- 🩻 **Research Intern, IIT Patna (2023).** Built an automatic radiology report generator: prepared 7,470 chest X-rays and 3,955 reports, and trained an encoder-decoder model with attention (CheXNet image features, GRU decoder) in TensorFlow/Keras, with the data split by patient.
+- 🩻 **Research Intern, IIT Patna (2023).** Built an automatic radiology report generator: prepared 7,470 chest X-rays and 3,955 reports, and trained an encoder-decoder model with attention (CheXNet image features, GRU decoder) in TensorFlow/Keras, with the data split by patient. Later fixed the loss masking (78% of the training targets were padding) and added beam search, raising BLEU-1 from 0.19 to 0.41 on 350 test patients.
 
 ## Skills
 
@@ -51,7 +51,7 @@ Compares five image models on 12 plant seedling species.
 |---|---|
 | **Agentic AI & LLMs** | LangGraph, LangChain, Multi-Agent Systems, RAG, MCP, OpenAI API, AWS Bedrock, Guardrails, LLM Evaluation, LangSmith, Prompt Engineering |
 | **Machine Learning & NLP** | PyTorch, TensorFlow, Hugging Face Transformers, Computer Vision, scikit-learn, ONNX Runtime |
-| **Backend & Cloud** | FastAPI, PostgreSQL, Pinecone, Docker, Linux, GitHub Actions, pytest, AWS (S3, ECR, EC2) |
+| **Backend & Cloud** | FastAPI, REST APIs, PostgreSQL, Pinecone, Docker, Linux, Git, GitHub Actions, CI/CD, pytest, AWS (S3, ECR, EC2) |
 | **Data Science** | Pandas, NumPy, Statistical Modeling, Simulation-Based Inference, Model Evaluation |
 | **Programming** | Python, SQL, C/C++, JavaScript |
 
