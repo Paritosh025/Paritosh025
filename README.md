@@ -2,7 +2,7 @@
 
 **AI Engineer | Agentic AI & LLM Systems | RAG & NLP**
 
-I'm a Master's student in Data Science at TU Dortmund. I build AI agents and RAG systems, deploy them on AWS, and test them with real measurements. I'm also a co-author of an ICPR 2024 paper on text generation.
+I'm a Master's student in Data Science at TU Dortmund. I work on different kinds of AI agents, from multi-agent trip planners to secure RAG assistants, and I want to keep building in this field. I'm also a co-author of an ICPR 2024 paper on text generation.
 
 📍 Dortmund, Germany. **Open to internships and working student roles in AI and LLM engineering.**
 
@@ -15,10 +15,11 @@ I'm a Master's student in Data Science at TU Dortmund. I build AI agents and RAG
 AI agents that plan business trips and catch policy violations before booking, not after the money is spent.
 
 - Flight, hotel, weather and policy agents run in parallel, and a manager approves every trip
+- An n8n workflow emails the manager every policy violation and saves each decision in an audit log
 - Detected policy violations: **29% → 100%** on a live 10-trip benchmark
-- Planning time **52% lower**, cost per trip **33% lower**
+- Planning time **52% lower**, cost per trip **33% lower**, 68 automated tests
 
-`LangGraph` `MCP` `Corrective RAG` `FastAPI` `PostgreSQL` `ONNX Runtime` `AWS`
+`LangGraph` `MCP` `n8n` `Corrective RAG` `FastAPI` `PostgreSQL` `ONNX Runtime` `AWS`
 
 ### 🔐 [NeedToKnow](https://github.com/Paritosh025/needtoknow-ai): secure enterprise RAG assistant (2026)
 
@@ -26,7 +27,8 @@ Gives employees cited answers from company documents while keeping restricted fi
 
 - Permissions are checked inside every search: **0 leaks in 660** retrieved passages
 - **29 of 29** test questions answered correctly, typically in **2.4 seconds**
-- Guardrails against prompt injection, masking of personal data, and 136 automated tests
+- Guardrails against prompt injection and masking of personal data
+- **161 automated tests** and security scans (Bandit, pip-audit) run in CI on every change
 
 `AWS Bedrock` `LangGraph` `Pinecone` `Guardrails` `Docker` `GitHub Actions`
 
