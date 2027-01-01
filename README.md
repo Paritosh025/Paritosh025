@@ -28,7 +28,7 @@ Gives employees cited answers from company documents while keeping restricted fi
 - Permissions are checked inside every search: **0 leaks in 660** retrieved passages
 - **29 of 29** test questions answered correctly, typically in **2.4 seconds**
 - Guardrails against prompt injection and masking of personal data
-- **161 automated tests** and security scans (Bandit, pip-audit) run in CI on every change
+- **169 automated tests** and security scans (Bandit, pip-audit) run in CI on every change
 
 `AWS Bedrock` `LangGraph` `Pinecone` `Guardrails` `Docker` `GitHub Actions`
 
